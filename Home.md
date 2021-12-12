@@ -1,0 +1,1 @@
+This Open Source Malaria (OSM) wiki can be used for general things about OSM that might help the novice understand and engage with the consortium.
